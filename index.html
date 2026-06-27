@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lauren Knows Social — Social Strategy for Marketplace Vendors</title>
+<meta name="description" content="Social strategy and content creation that puts the right buyers in front of what you sell.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f3ecdd;
+    --paper-2:#ece2cf;
+    --ink:#211e18;
+    --ink-soft:#4a443a;
+    --pine:#2b4034;
+    --pine-deep:#1f2f26;
+    --ochre:#c2862f;
+    --ochre-deep:#a36e22;
+    --rule:#c9bda3;
+    --maxw:1080px;
+  }
+
+  *{box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Newsreader",Georgia,serif;
+    font-size:19px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- typewritten inventory tag (the signature) ---------- */
+  .tag{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    font-family:"Space Mono",monospace;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    padding:7px 14px 7px 26px;
+    border:1.5px solid currentColor;
+    border-radius:3px;
+    position:relative;
+    line-height:1;
+  }
+  .tag::before{
+    content:"";
+    position:absolute;
+    left:11px;
+    top:50%;
+    width:7px;height:7px;
+    margin-top:-3.5px;
+    border-radius:50%;
+    border:1.5px solid currentColor;
+    background:transparent;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--pine);
+    color:var(--paper);
+    padding:96px 0 104px;
+    border-bottom:6px solid var(--ochre);
+  }
+  .hero .tag{color:var(--ochre);}
+  .hero h1{
+    font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:800;
+    font-size:clamp(2.7rem,7.4vw,5.4rem);
+    line-height:.98;
+    letter-spacing:-.02em;
+    margin:26px 0 0;
+    max-width:14ch;
+  }
+  .hero h1 em{
+    font-style:normal;
+    color:var(--ochre);
+  }
+  .hero .lede{
+    max-width:46ch;
+    margin:28px 0 0;
+    font-size:clamp(1.12rem,2.3vw,1.4rem);
+    line-height:1.5;
+    color:#e7ddc6;
+  }
+  .by{
+    font-family:"Space Mono",monospace;
+    font-size:12px;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:#9fb3a4;
+    margin-top:46px;
+  }
+
+  /* ---------- overview ---------- */
+  .overview{padding:84px 0 40px;}
+  .overview .label{
+    font-family:"Space Mono",monospace;
+    font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--ochre-deep);
+  }
+  .overview p{
+    font-size:clamp(1.3rem,3vw,1.75rem);
+    line-height:1.5;
+    max-width:24ch;
+    margin:0;
+  }
+  .overview .body{
+    font-size:1.18rem;
+    line-height:1.65;
+    color:var(--ink-soft);
+    max-width:60ch;
+    margin:26px 0 0;
+  }
+  .overview .grid{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);
+    gap:18px 56px;
+    align-items:start;
+    margin-top:18px;
+  }
+
+  /* ---------- pillars ---------- */
+  .pillars{padding:34px 0 30px;}
+  .pillar{
+    border-top:1.5px solid var(--rule);
+    padding:42px 0;
+    display:grid;
+    grid-template-columns:170px minmax(0,1fr);
+    gap:40px;
+    align-items:start;
+  }
+  .pillar:last-child{border-bottom:1.5px solid var(--rule);}
+  .pillar .tag{color:var(--pine);}
+  .pillar .num{
+    display:block;
+    font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:800;
+    font-size:2.1rem;
+    color:var(--ochre);
+    margin-top:16px;
+    letter-spacing:-.02em;
+  }
+  .pillar h2{
+    font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:700;
+    font-size:clamp(1.7rem,3.6vw,2.4rem);
+    line-height:1.04;
+    letter-spacing:-.015em;
+    margin:0 0 14px;
+  }
+  .pillar p{
+    margin:0;
+    font-size:1.15rem;
+    line-height:1.66;
+    color:var(--ink-soft);
+    max-width:58ch;
+  }
+
+  /* ---------- cta ---------- */
+  .cta{
+    background:var(--pine-deep);
+    color:var(--paper);
+    margin-top:64px;
+    padding:84px 0 90px;
+    border-top:6px solid var(--ochre);
+  }
+  .cta .tag{color:var(--ochre);}
+  .cta h2{
+    font-family:"Bricolage Grotesque",sans-serif;
+    font-weight:800;
+    font-size:clamp(2.3rem,6vw,4rem);
+    line-height:1;
+    letter-spacing:-.02em;
+    margin:22px 0 0;
+  }
+  .cta p{
+    max-width:44ch;
+    margin:22px 0 0;
+    font-size:1.2rem;
+    line-height:1.55;
+    color:#e7ddc6;
+  }
+  .cta .actions{
+    margin-top:38px;
+    display:flex;flex-wrap:wrap;gap:16px;align-items:center;
+  }
+  .btn{
+    display:inline-block;
+    font-family:"Space Mono",monospace;
+    font-size:14px;font-weight:700;letter-spacing:.05em;
+    text-decoration:none;
+    padding:16px 30px;
+    border-radius:4px;
+    background:var(--ochre);
+    color:var(--pine-deep);
+    border:2px solid var(--ochre);
+    transition:transform .15s ease, background .15s ease;
+  }
+  .btn:hover{background:#d9982f;transform:translateY(-2px);}
+
+  /* ---------- footer ---------- */
+  footer{
+    background:var(--pine-deep);
+    color:#90a397;
+    padding:0 0 54px;
+    font-family:"Space Mono",monospace;
+    font-size:12px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+  }
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;border-top:1px solid #34453b;padding-top:26px;}
+  footer a{color:#90a397;text-decoration:none;}
+  footer a:hover{color:var(--ochre);}
+
+  /* ---------- focus / motion ---------- */
+  a:focus-visible,.btn:focus-visible{outline:3px solid var(--ochre);outline-offset:3px;}
+
+  @media (prefers-reduced-motion:no-preference){
+    .reveal{opacity:0;transform:translateY(16px);animation:rise .7s ease forwards;}
+    .reveal.d1{animation-delay:.08s;}
+    .reveal.d2{animation-delay:.16s;}
+    .reveal.d3{animation-delay:.24s;}
+    @keyframes rise{to{opacity:1;transform:none;}}
+  }
+
+  @media (max-width:720px){
+    body{font-size:18px;}
+    .hero{padding:70px 0 76px;}
+    .overview .grid{grid-template-columns:1fr;gap:8px;}
+    .overview p{max-width:18ch;}
+    .pillar{grid-template-columns:1fr;gap:18px;}
+    .pillar .num{margin-top:4px;}
+  }
+</style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="wrap">
+      <span class="tag reveal">Lauren Knows Social</span>
+      <h1 class="reveal d1">Social strategy that drives <em>real results</em></h1>
+      <p class="lede reveal d2">Strategy and content built to put the right buyers in front of what you sell, and get them through the door.</p>
+      <p class="by reveal d3">Strategy &amp; Content Creation</p>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="overview">
+      <div class="wrap">
+        <div class="grid">
+          <div>
+            <span class="label">What social strategy is</span>
+            <p>The plan behind a presence that actually sells.</p>
+          </div>
+          <div class="body">
+            <p style="margin:0 0 18px;">Social strategy is the plan behind a consistent presence that reaches the right people and turns their interest into action. It comes down to knowing who you're talking to, what you're saying, and why it matters to them.</p>
+            <p style="margin:0;">With that in place, posting stops being a guessing game and starts doing real work for your business.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pillars">
+      <div class="wrap">
+
+        <article class="pillar">
+          <div>
+            <span class="tag">Lot 01</span>
+            <span class="num">01</span>
+          </div>
+          <div>
+            <h2>Strategy</h2>
+            <p>A clear strategy means you stop guessing what to post and when. We get specific about who your ideal customer is, what they care about, and where they spend their attention. From there we build a consistent approach that positions you as the person who knows this space. Your strategy becomes the backbone of everything you create, so each post has a job and moves people closer to buying from you.</p>
+          </div>
+        </article>
+
+        <article class="pillar">
+          <div>
+            <span class="tag">Lot 02</span>
+            <span class="num">02</span>
+          </div>
+          <div>
+            <h2>Content Creation</h2>
+            <p>Once the strategy is set, content gets a lot simpler. We build scripts and frameworks so you always know what to say, and we get you on camera talking about your pieces. People buy from people they trust, and there's no faster way to build that than letting buyers hear you talk about what you sell and why you love it. Being on camera is more comfortable than most people expect, and it's where the real connection happens.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="wrap">
+        <span class="tag">Next Step</span>
+        <h2>Let's talk</h2>
+        <p>Tell me what you're selling and what you want more of. We'll figure out the right approach together.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:hello@laurenknowssocial.com?subject=Marketplace%20social%20strategy">Start the conversation</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Lauren Knows Social</span>
+      <span>Fairfield County, CT</span>
+    </div>
+  </footer>
+
+</body>
+</html>
